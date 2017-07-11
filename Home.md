@@ -12,8 +12,8 @@
 - openBaloonsOnStart - Открывать балун сразу при создании карты - 1 или 0, по умолчанию 0
 
 - Layouts - Собственные шаблоны yandex через JSON
-подробнее тут: https://tech.yandex.ru/maps/doc/jsapi/2.1/ref/reference/Template-docpage/ .
-Пример использования:
+   подробнее тут: https://tech.yandex.ru/maps/doc/jsapi/2.1/ref/reference/Template-docpage/ .
+   Пример использования:
 ```json
 {"awg#filialPoint":"
 	<div class='filial_point hover_{{state.hover}} active_{{state.active}}'>
@@ -29,8 +29,8 @@
 ```
 
 - geoObjectsForYandexMapArrayJSON - геообъекты в JSON
-подробнее тут: https://tech.yandex.ru/maps/doc/jsapi/2.1/ref/reference/GeoObject-docpage/
-Пример использования:
+   подробнее тут: https://tech.yandex.ru/maps/doc/jsapi/2.1/ref/reference/GeoObject-docpage/
+   Пример использования:
 ```json
 [ {
 	"type":"Feature",
